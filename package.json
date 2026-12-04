@@ -1,0 +1,15 @@
+{
+  "name": "storage-bucket-log-access-pipeline-validator",
+  "version": "1.0.0",
+  "description": "模拟对象存储访问日志的本地缓冲、批量上传与审计覆盖校验",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.js"
+  },
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "license": "MIT"
+}
